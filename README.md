@@ -10,4 +10,4 @@
 
 此倉庫只提供正式版 APK 下載及相關說明，不包含 Mix Keyboard 的應用程式原始碼。GitHub 自動顯示的 Source code 壓縮檔只含此下載倉庫的文件。第三方授權資料見 [NOTICE.md](NOTICE.md)。
 
-[Mix Keyboard 官方網站](https://mix-keyboard.azure-oak-1032.chatgpt.site/)
+[Mix Keyboard 官方網站](https://mixkeyboard.kovami.app/)
