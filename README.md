@@ -6,6 +6,8 @@
 - [通用 APK（280.5 MB）](https://github.com/3k1c/Mix-Keyboard-Downloads/releases/download/v2.0.0/Mix-Keyboard-2.0.0.apk)：其他支援的 CPU 架構，或不確定時下載。
 - [查看最新版本及更新內容](https://github.com/3k1c/Mix-Keyboard-Downloads/releases/latest)
 
+**平時用速成？** 歡迎香港 Android 用家[試用 5 分鐘，分享打字感受](https://github.com/3k1c/Mix-Keyboard-Downloads/issues/1)。
+
 適用 Android 10 或以上。沿用原有正式簽署及套件名稱，可直接覆蓋升級；建議先備份個人詞庫，不需卸載舊版。下載 APK 後，在手機開啟檔案安裝。Android 可能要求你允許該瀏覽器安裝應用程式。
 
 語音及中文手寫模型首次使用時需要網絡下載，完成後可離線使用。
